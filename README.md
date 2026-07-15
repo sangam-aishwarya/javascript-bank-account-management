@@ -17,6 +17,10 @@ The bank account system includes:
 - Display withdrawal history
 - Prevent invalid transactions
 
+## Preview
+
+![Markdown Converter Screenshot](screenshots/bank-account-management.png)
+
 ## Technologies Used
 
 - JavaScript (ES6)
